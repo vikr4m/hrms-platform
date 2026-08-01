@@ -51,6 +51,7 @@
         <module>auth-service</module>
         <module>employee-service</module>
         <module>gateway-service</module>
+        <module>common-spring</module>
     </modules>
 
     <dependencyManagement>
