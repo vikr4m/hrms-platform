@@ -1,0 +1,11 @@
+package io.github.vikr4m.hrms.auth.dto;
+
+import java.util.UUID;
+
+public record UserResponse(
+        UUID id,
+        String username,
+        String email,
+        boolean enabled,
+        boolean accountLocked
+) { }

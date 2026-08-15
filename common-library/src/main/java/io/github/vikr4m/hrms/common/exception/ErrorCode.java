@@ -13,6 +13,10 @@ public enum ErrorCode {
             "The requested resource was not found.",
             404),
 
+    RESOURCE_ALREADY_EXISTS("COMMON_003",
+            "The requested resource already exists.",
+            409),
+
     //validation
     VALIDATION_FAILED("VALIDATION_001",
             "Request validation failed.",
